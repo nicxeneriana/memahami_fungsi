@@ -1,0 +1,1 @@
+# memahami_fungsi
